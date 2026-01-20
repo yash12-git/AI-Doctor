@@ -1,0 +1,19 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+pipenv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Project specific audio/image files
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+gtts_testing_autoplay.mp3
+final.mp3
