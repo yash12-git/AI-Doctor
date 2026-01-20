@@ -70,7 +70,6 @@ def text_to_speech_with_gtts(input_text, output_filepath):
             subprocess.run(["afplay", output_filepath])
         elif os_name == "Windows":
             full_path = os.path.abspath(output_filepath)
-            # Use a more direct MediaPlayer command with a forced .Play() signal
             powershell_command = f"""
             Add-Type -AssemblyName presentationCore;
             $player = New-Object system.windows.media.mediaplayer;
